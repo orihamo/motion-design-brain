@@ -18,8 +18,10 @@ Every tool, repo, library and skill named in the source videos, checked on 26 De
 | Whisper | [https://github.com/openai/whisper](https://github.com/openai/whisper) | OpenAI speech-recognition model for transcription/caption timing. | 3 | 1 | verified-repo |
 | Earshot | [https://github.com/Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Sound-effects / listening tooling for coding agents (CLI, Python API, MCP server, agent skills). | 3 | 1 | verified-repo |
 | YT-DLP MCP | no verified public link found | An MCP wrapper around yt-dlp for fetching reference video/subtitles. yt-dlp itself is verified at https://github.com/yt-dlp/yt-dlp, but no single canonical 'YT-DLP MCP' server could be verified. No verified public link found for the MCP wrapper. Search used: 'yt-dlp MCP server GitHub'. | 3 | 1 | unverified |
-| DesignCode Agent Skills (Meng To) | [https://github.com/MengTo/Skills](https://github.com/MengTo/Skills) | Meng To (DesignCode) agent skills for Codex/Claude/Cursor: web, 3D, illustration, UI, games demos. Same repo as 'MengTo Skills' (video 27) - alias/duplicate, one link. | 5 | 1 | verified-repo |
-| Codex / Claude Code / Cursor | [https://openai.com/codex/](https://openai.com/codex/) | Coding agents the skills run in. Codex: openai.com/codex; Claude Code: https://claude.com/claude-code; Cursor: cursor.com. Three products grouped as one entry in the source. | 5 | 1 | verified-official |
+| MengTo Skills | [https://github.com/MengTo/Skills](https://github.com/MengTo/Skills) | Meng To's DesignCode Agent Skills: reference demos, 3D recipes, SVG styles and UI design. | 5, 27 | 2 | verified-repo |
+| Codex | [https://openai.com/codex/](https://openai.com/codex/) | Coding agent in video 5. Named in the prompt field of the concept in video 33. | 5, 33 | 2 | verified-official |
+| Claude Code | [https://claude.com/product/claude-code](https://claude.com/product/claude-code) | Coding agent for skill-file workflows. | 5, 24 | 2 | verified-official |
+| Cursor | [https://cursor.com/](https://cursor.com/) | Code editor with agent support. | 5 | 1 | verified-official |
 | Swift / native macOS | [https://developer.apple.com/swift/](https://developer.apple.com/swift/) | Apple's language for native macOS/iOS apps (video 6's menu-bar app). Also swift.org / developer.apple.com/swift. | 6 | 1 | verified-official |
 | Premiere Pro | [https://www.adobe.com/products/premiere.html](https://www.adobe.com/products/premiere.html) | Adobe video editor. | 8 | 1 | verified-official |
 | MotionSites | [https://motionsites.ai](https://motionsites.ai) | Catalog/prompts for animated, motion-heavy websites; also publishes a free Claude skill (github.com/Motionsites-AI/claude-skill). Verified via Dec 2026 UI-library roundups matching video 9. | 9 | 1 | verified-official |
@@ -55,10 +57,25 @@ Every tool, repo, library and skill named in the source videos, checked on 26 De
 | Dream Loop | [https://github.com/achimala/dream-loop](https://github.com/achimala/dream-loop) | Skill: generate a target image, build toward it (Blender for custom 3D), separate critic agent compares screenshot vs target until it passes. Install: npx skills add achimala/dream-loop. | 27 | 1 | verified-repo |
 | Hairline | [https://hairline.lucasmarkes.com](https://hairline.lucasmarkes.com) | 33 isometric SVG line drawings that react to the pointer; plain SVG, no dependencies. | 27 | 1 | verified-official |
 | Emil Kowalski design skills | [https://github.com/emilkowalski/skills](https://github.com/emilkowalski/skills) | Design-engineering skills: animation decisions, easing/duration/choreography, gestures, UI polish, when not to animate. Install: npx skills add emilkowalski/skills. | 27 | 1 | verified-repo |
-| MengTo Skills | [https://github.com/MengTo/Skills](https://github.com/MengTo/Skills) | Meng To's skills for designers/builders (references -> repeatable builds, 3D recipes, SVG styles). Same repo as 'DesignCode Agent Skills (Meng To)' (video 5) - alias/duplicate. | 27 | 1 | verified-repo |
 | rea-video | [https://github.com/JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Reverse-engineer any video shot by shot (filmed/AI/coded) into a VIDEO.md remake breakdown for agents. | 28 | 1 | verified-repo |
 
+## Products shown in the films (not tools)
+
+Videos 33-38 are concept films and spec ads. These six products are what the films are about. They are listed so the examples can be found, not because a creator used them to make anything.
+
+| Product | Link | What it is | Videos | Freq | Status |
+|---|---|---|---|---|---|
+| ChatGPT | [https://chatgpt.com/](https://chatgpt.com/) | Assistant shown in a musician concept with a Codex prompt. The model picker and controls are concept UI. | 33 | 1 | verified-official |
+| Each Labs | [https://www.eachlabs.ai/](https://www.eachlabs.ai/) | AI model and workflow platform. The spec ad illustrates a backup step during video upscaling. | 34 | 1 | verified-official |
+| General Translation | [https://generaltranslation.com/](https://generaltranslation.com/) | Localization platform. The demo pairs text changes with layout and context changes. | 35 | 1 | verified-official |
+| TwelveLabs | [https://www.twelvelabs.io/](https://www.twelvelabs.io/) | Video understanding and search. The demo retrieves a clip from a description. | 36 | 1 | verified-official |
+| Pangram | [https://www.pangram.com/](https://www.pangram.com/) | AI content detector. The spec ad uses a scene with two different layers. | 37 | 1 | verified-official |
+| Color | [https://colorapp.com/](https://colorapp.com/) | AI assistant. The dinner planning ad shows the domain on its end card. | 38 | 1 | verified-official |
+
 ## Aliases and ambiguities
+
+- **Videos 33-38** show products in concepts or spec ads. A verified-official link confirms the product's identity only. No editing software is named.
+- **The End** (video 39) is fictional. The comparison uses GPT and [Claude Opus](https://www.anthropic.com/claude/opus) names. Treat the model labels in videos 33 and 39 as screen copy. The versions are unverified here and the parody scores are invented.
 
 - **MengTo Skills = DesignCode Agent Skills (Meng To)** - same repo, https://github.com/MengTo/Skills (videos 5 and 27).
 - **Motion = motion.dev**, formerly Framer Motion (video 2).

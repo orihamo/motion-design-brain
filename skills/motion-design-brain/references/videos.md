@@ -1,6 +1,6 @@
-# The 32 source videos
+# The 39 source videos
 
-32 public Instagram reels about motion and design, reviewed in December 2026. Seven are only loosely related to motion design and are marked 'loosely related' next to the creator. 'Source' says whether the skills were taught, shown, or inferred from visuals.
+39 public Instagram reels about motion and design, reviewed in December 2026. Seven are only loosely related to motion design and are marked 'loosely related' next to the creator. 'Source' says whether the skills were taught, shown, or inferred from visuals. For videos 33-39, the source lists the evidence reviewed. The products are subjects of spec ads or concepts. The edits do not identify the production software.
 
 | # | Creator | Post date | What it teaches/shows | Skills | Source |
 |---|---|---|---|---|---|
@@ -36,6 +36,13 @@
 | 30 | [@niki.aroca](https://www.instagram.com/reel/DgutYzAoixH/) | 2026-12-09 | Golden-ratio color palette in 30 seconds: main, accent, light, dark | Golden-ratio color palette construction; Hue rotation (137.5 degrees) for accents; Saturation/brightness scaling for light and dark shades; Applying palettes to web design | taught |
 | 31 | [@arshan.adili](https://www.instagram.com/reel/Dgtu1cRyLXi/) | 2026-12-08 | 10 mobile app navigation patterns that don't feel generic | Mobile navigation patterns: shrink-on-scroll, floating pill, expanding menu; Gesture navigation: swipe tabs, swipe-back, hold-for-shortcuts; Animated tab icons and collapsing titles; Drawer and bottom-search placement (thumb reach) | taught |
 | 32 | [@shiv.remastered](https://www.instagram.com/reel/DgsEoveSQFd/) | 2026-12-08 | 13 microinteractions that make a website feel premium | Spring physics and interruptible animation; Button press, tab indicator and number-counter animation; Expanding cards/buttons and icon morphing; Magnetic buttons and mouse spotlight; Directional slide transitions; Animated sorting and drag-and-drop shifting; Animated undo; Motion as perceived quality | taught |
+| 33 | [@itswylvo](https://www.instagram.com/reel/DhPbzqhhFd4/) | 2026-12-22 | Nine-beat breakdown of a ChatGPT concept film for musicians | ChatGPT and Codex concept UI; Curved pointer paths and drag feedback; Cover art carried from upload to waveform to 3D player; Exploded view and reassembly; Poster variation and return to the opening horizon | caption + labeled frames + audio |
+| 34 | [@itswylvo](https://www.instagram.com/reel/DhaHDgWBCXb/) | 2026-12-26 | Each Labs spec ad breakdown: a failed upscale recovers on a backup model | Action matched to a button label; Partial render and error state; Same shot before and after recovery; Sound drop and restart; Examples after proof | caption + labeled frames + audio |
+| 35 | [@itswylvo](https://www.instagram.com/reel/DhXOwiFhttZ/) | 2026-12-25 | General Translation spec ad breakdown: show why context matters | Multilingual kinetic type; Button width changes; Right-to-left layout; Same word on an action and a price tag; Voiceover timed to UI changes | caption + labeled frames + narration |
+| 36 | [@itswylvo](https://www.instagram.com/reel/DhUjpyWurWR/) | 2026-12-24 | TwelveLabs video search breakdown: find a rocket in a fast montage | Three-frame clue at 24fps; Thumbnail grid and magnifier; Spoken query; Full-size replay with countdown and launch audio | caption + labeled frames + narration |
+| 37 | [@itswylvo](https://www.instagram.com/reel/DhYVVAOhRrj/) | 2026-12-25 | Pangram spec ad: guess which part of a fox clip is synthetic | Question before demo; Pixel motif across type and scan; Text, image and video tabs; Isolate the changed layer; Pause before the answer | caption + frames + narration |
+| 38 | [@itswylvo](https://www.instagram.com/reel/DhbMTUmh63t/) | 2026-12-26 | Color voice assistant spec ad: plan a dinner through dialogue | One plate per guest; Type integrated into props; Seat count tied to arrivals; Invitation and confirmation; Wider table as a closing callback | caption + frames + dialogue |
+| 39 | [@itswylvo](https://www.instagram.com/reel/DhV8fFzhoVE/) | 2026-12-24 | The End, a parody of an AI launch with invented scores | Talking head and kinetic type; Token selection and animated grids; Calendar zoom from a single event to the year; Repeated setup with escalating consequences; Dark mode as an exit transition | caption + frames + narration |
 
 ## Loosely related videos (numbered as in table)
 4. [@keremgok.ai](https://www.instagram.com/reel/DhRL-YhIGaS/) - AI montage inspiration.

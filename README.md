@@ -4,7 +4,7 @@
 
 A skill that teaches your coding agent how to do motion and design work: UI animation, launch and explainer videos, and AI-generated video.
 
-I went through 32 public Instagram reels about motion and design in December 2026 and wrote down what each one teaches. This skill is those notes, sorted into checklists, one working method and a checked list of the tools the creators use.
+I went through 39 public Instagram reels about motion and design in December 2026 and wrote down what each one teaches. This skill is those notes, sorted into checklists, one working method and a checked list of tools the creators mention or show.
 
 It works in Claude Code, Codex, Cursor and any other agent that reads `SKILL.md` files.
 
@@ -16,7 +16,7 @@ It gives the agent knowledge. It does not render anything by itself.
 |---|---|
 | Give the agent design and motion checklists to work from | Make a video or an animation without other tools |
 | Push the agent to work from references and check its own frames | Replace taste. You still pick the reference |
-| Point to 54 tools with links that were checked | Install those tools for you |
+| Point to 54 tools, each with a link and a note on how it was checked | Install those tools for you |
 
 ## Install
 
@@ -51,8 +51,9 @@ Ask in your own words. The agent picks the skill up when the request is about mo
 | File | What it holds |
 |---|---|
 | `SKILL.md` | The checklists and the method. This is what the agent reads first. |
-| `references/videos.md` | All 32 reels: creator, link, date, and what each one teaches. |
-| `references/tools-and-links.md` | Every tool named in the reels, with a link and a note on how it was checked. |
+| `references/videos.md` | All 39 reels: creator, link, date, and what each one teaches. |
+| `references/tools-and-links.md` | The 54 tools, plus the six products the concept films are about, with links and verification notes. |
+| `references/product-films.md` | Seven @itswylvo examples, a timed shot breakdown and a 12-second exercise. |
 | `references/learning-path.md` | A five-stage study order with a practice exercise per stage. |
 
 The skill covers five areas, in this order:
@@ -76,9 +77,9 @@ Most of the reels were less about classic motion design than about getting an AI
 
 ## Credit
 
-Every idea here comes from the creators of the 32 reels. Each one is named and linked in [`references/videos.md`](skills/motion-design-brain/references/videos.md). Go and follow them.
+The source material comes from the creators of the 39 reels. Each one is named and linked in [`references/videos.md`](skills/motion-design-brain/references/videos.md). Go and follow them.
 
-The notes are my summary of what each reel teaches. They are not transcripts, and no video, audio or image from any reel is in this repository.
+The notes are my summary of what each reel teaches. The suggested UI timings, spring settings and exercises are starting points for implementation. This repository includes no transcripts, video, audio or images from the reels.
 
 If one of the reels is yours and you want the entry changed or removed, open an issue and I will do it.
 
@@ -87,7 +88,7 @@ If one of the reels is yours and you want the entry changed or removed, open an 
 - Links were checked on 26 December 2026. Tools move and repos get renamed.
 - Two tools named in the reels could not be matched to one public project: Motion Director and the YT-DLP MCP. They are marked unverified, with the reason.
 - The reels do not say which Blender MCP server their creators used. Both candidates are listed.
-- Seven of the 32 reels are only loosely related to motion design. They are marked.
+- Seven of the 39 reels are only loosely related to motion design. They are marked.
 - Check the licence of a tool before you use it for paid work. Some of them are free only for personal use.
 
 ## Licence
