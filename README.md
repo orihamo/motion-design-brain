@@ -4,7 +4,7 @@
 
 A skill that teaches your coding agent how to do motion and design work: UI animation, launch and explainer videos, and AI-generated video.
 
-I went through 39 public Instagram reels about motion and design in December 2026 and wrote down what each one teaches. This skill is those notes, sorted into checklists, one working method and a checked list of tools the creators mention or show.
+I went through 57 public Instagram reels about motion and design in December 2026 and wrote down what each one teaches. This skill is those notes, sorted into checklists, one working method and a checked list of tools the creators mention or show.
 
 It works in Claude Code, Codex, Cursor and any other agent that reads `SKILL.md` files.
 
@@ -51,9 +51,11 @@ Ask in your own words. The agent picks the skill up when the request is about mo
 | File | What it holds |
 |---|---|
 | `SKILL.md` | The checklists and the method. This is what the agent reads first. |
-| `references/videos.md` | All 39 reels: creator, link, date, and what each one teaches. |
-| `references/tools-and-links.md` | The 54 tools, plus the six products the concept films are about, with links and verification notes. |
-| `references/product-films.md` | Seven @itswylvo examples, a timed shot breakdown and a 12-second exercise. |
+| `references/videos.md` | All 57 reels: creator, link, date, and what each one teaches. |
+| `references/tools-and-links.md` | The 54 tools, plus six products shown in videos 33-38, with links and verification notes. |
+| `references/product-films.md` | Ten @itswylvo examples, a timed shot breakdown, timings measured across nine of the films and a 12-second exercise. |
+| `references/short-form-edits.md` | Fifteen @edita.visuals vertical edits: timing defaults, a three-second close and 22 effect recipes. |
+| `references/remake-walkthrough.md` | A full teardown-to-remake case: one reference film rebuilt in code on a different song. |
 | `references/learning-path.md` | A five-stage study order with a practice exercise per stage. |
 
 The skill covers five areas, in this order:
@@ -77,7 +79,7 @@ Most of the reels were less about classic motion design than about getting an AI
 
 ## Credit
 
-The source material comes from the creators of the 39 reels. Each one is named and linked in [`references/videos.md`](skills/motion-design-brain/references/videos.md). Go and follow them.
+The source material comes from the creators of the 57 reels. Each one is named and linked in [`references/videos.md`](skills/motion-design-brain/references/videos.md). Go and follow them.
 
 The notes are my summary of what each reel teaches. The suggested UI timings, spring settings and exercises are starting points for implementation. This repository includes no transcripts, video, audio or images from the reels.
 
@@ -85,10 +87,10 @@ If one of the reels is yours and you want the entry changed or removed, open an 
 
 ## Limits
 
-- Links were checked on 26 December 2026. Tools move and repos get renamed.
+- Links were checked on 26 December 2026. Tools move and repos get renamed. The links for the 18 reels added last (videos 40-57) and the clean cuts in rows 34-36 and 40-42 were taken from a local snapshot on 26-27 December 2026.
 - Two tools named in the reels could not be matched to one public project: Motion Director and the YT-DLP MCP. They are marked unverified, with the reason.
 - The reels do not say which Blender MCP server their creators used. Both candidates are listed.
-- Seven of the 39 reels are only loosely related to motion design. They are marked.
+- Seven of the 57 reels are only loosely related to motion design. They are marked.
 - Check the licence of a tool before you use it for paid work. Some of them are free only for personal use.
 
 ## Licence

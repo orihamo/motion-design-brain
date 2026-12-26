@@ -1,11 +1,11 @@
 ---
 name: motion-design-brain
-description: Motion and design know-how distilled from 39 public Instagram reels (December 2026). Covers design fundamentals, UI motion craft, product film timing, the video pipeline, AI skill-file workflows with reference-driven generation and critic loops, 3D and generated worlds, and tool selection. Use for motion design, animation, UI polish, launch or explainer videos, and AI-generated video or design work.
+description: Motion and design know-how distilled from 57 public Instagram reels (December 2026). Covers design fundamentals, UI motion craft, product film and vertical edit timing, the video pipeline, AI skill-file workflows with reference-driven generation and critic loops, 3D and generated worlds, and tool selection. Use for motion design, animation, UI polish, launch or explainer videos, and AI-generated video or design work.
 ---
 
 # Motion Design Brain
 
-Checklists and methods taken from 39 public reels about motion and design. Full evidence: `references/videos.md` (39 videos), `references/tools-and-links.md` (54 tools), `references/learning-path.md` (study order). Most of the sources are less about traditional motion design than about **teaching AI agents to do motion and design** through skill files, reference examples, self-checking frames, and critic loops. Default to that workflow.
+Checklists and methods taken from 57 public reels about motion and design. Full evidence: `references/videos.md` (57 videos), `references/tools-and-links.md` (54 tools), `references/learning-path.md` (study order). Most of the sources are less about traditional motion design than about **teaching AI agents to do motion and design** through skill files, reference examples, self-checking frames, and critic loops. Default to that workflow.
 
 ## How to work
 - For live UI, check the static states first, then use the UI motion rules. For a film, work from the storyboard and shot checks. Use the project's existing renderer when it fits.
@@ -25,6 +25,7 @@ Checklists and methods taken from 39 public reels about motion and design. Full 
 Start with one interaction that explains a change. The live UI timings and spring settings below are suggested defaults.
 - Write a motion spec per trigger: old state -> new state, moving layer, fixed anchor, duration or spring, interruption and reduced-motion behavior.
 - Keep the hit area still. On press, scale the inner face to 0.98 in 80ms. Release or cancel back to 1 in 140ms with ease-out.
+- In a filmed demo only, compress the pressed face to 85-92% of its width and recover it, all within 200ms (#34, #40).
 - For a tab or billing switch, move one indicator to the selected label's measured bounds in 200ms with cubic-bezier(0.2, 0, 0, 1). Reverse from its current position. Keep focus on the control.
 - Microinteraction menu (#32): sliding tab indicator, animated number counter, expanding card, icon morph, magnetic button, mouse spotlight, directional slide, animated sort and drag shift, animated undo.
 - Use a spring for a draggable target on release (mass 1, stiffness 400, damping 36). On reversal, retarget from the current position and velocity. Never queue clicks.
@@ -39,19 +40,36 @@ Start with one interaction that explains a change. The live UI timings and sprin
 
 ## Video / motion-graphics pipeline
 - Structure first: Intro -> Problem -> Use Case -> CTA for a 40s explainer. For a short demo, pose a question or show the action in the first 3s, then prove what changed.
+- Give a product film a 1.9-3.5s hook with the first object already moving (#34-36, #40-42).
+- In an editor wrapper, show the prompt on frame 0 and fill the empty stage by 0.6s (edita R06, R07, R15).
 - In a filmed drag, light the target on entry, keep the grip fixed until release, then settle the item into its slot. Move the pointer clear while the viewer reads (#33).
+- Give a filmed pointer leg about 400ms, most of it braking. Compute the target after the camera transform (#34, #35, #37, #39, #40, #42).
 - Carry one identifiable object from input through processing to result. Reuse that result as the next input before introducing a variation (#33).
 - For a recovery feature, show the failure, the intervention and the same task succeeding. Save the montage of other examples until after proof (#34).
 - For search, plant a fleeting detail, ask the viewer to find it, then replay the match long enough to verify it (#36).
 - Direct like a film: storyboard each shot with its time range, focal object, action and sound cue. Land the visible change on the spoken verb or impact.
-- Make counts visible. Tie each increment to one object arriving (#38). For a comparison, hold the crop and remove only the changed layer (#37).
+- Make counts visible. Tie each increment to the group that lands, such as two plates for two seats (#38). For a comparison, hold the crop, change one layer and keep the foreground moving (#37).
 - To show scope, start on the single affected item and pull back to the whole set. Keep the selection color constant across the zoom (#39).
-- End on a shape or color from the opening. Let the name settle and hold it still long enough to read at playback size.
+- End on a shape or color from the opening, or finish one way with a separate 3.0s offer card (edita R04-R15). Let the name settle and hold it still long enough to read at playback size.
+- Give the closing chapter 2.1-3.9s (#34-36, #40-42), with about 1.6s of readable name (#34-42) and the small print about 0.4s after the name (#38, #40).
+- Turn an existing control or shape into the next scene. A button fills the frame in 333ms (#40).
+- Hide a replacement at a local loss of detail or at peak brightness (edita R01, R11).
+- For a ten-item reel, step a fixed index at unequal 0.5-2.4s intervals, then recap for 3.3s (edita R05, R11).
 - One pipeline: animation + captions + voiceover + sound design together, not bolted on after.
-- Sync craft: beat-synced cuts via music analysis (Librosa), millisecond/word-synced captions (WhisperX/Whisper), SFX on visual events (Earshot for agent sound work).
+- Sync craft: beat-synced cuts via music analysis (Librosa) with the grid as advisory, millisecond/word-synced captions (WhisperX/Whisper), SFX on visual events (Earshot for agent sound work).
+- Check each cue against both the nearest beat and the nearest audio attack. Picture sat a median 26ms from attacks and 81ms from beats (#34-42).
+- Keep three times per emphasised word: first pixel, readable, removal (edita R03, R05).
+- Type a short field at about 10-12 characters per second. Pause about 0.6s after the identifying noun (#36, #40).
+- Stagger by meaning: 125ms between landing pairs, 200ms between context controls, 400-467ms between a title and its details (#35, #38, #41).
 - Formats: set the delivery frame before storyboarding. Use 1080x1920 for vertical shorts. For a 16:9 demo in a vertical cut, reframe each action and check type at phone size.
 - Styles seen in the sources: pixel-art explainer, Vox collage from stills, minimal identity/logo kinetic type with measurement grids, surreal VFX/glitch/tracked outlines, circular vignette + fade transitions, type-on text.
 - Tools: After Effects/Premiere for manual craft; FFmpeg for processing/frame extraction; OpenCut as open-source editor; ElevenLabs for voice.
+
+## Nested timing: output frame, demo plane, overlay track
+- Output frame: in a vertical sales edit, hold the proposition outside the changing image and give the demo a bounded stage (edita R01, R11).
+- Demo plane: give the screen its own transform and cut list. One grew 47% in 1.67s under a still offer (edita R09).
+- Overlay track: key badges, captions and cursor on their own frames. A badge can step while the clip runs on (edita R05, R11).
+- Detect changes per region. A full-frame test caught 30 of 128, the action region 102 (edita R01-R15).
 
 ## AI skill-file workflow (core method)
 1. **Reference first.** Collect reference examples (videos, screenshots, demos). Reference-example-driven generation beats prompting from a blank page.
@@ -82,6 +100,8 @@ Start with one interaction that explains a change. The live UI timings and sprin
 
 ## References
 - `references/product-films.md` - for a short product demo, use @itswylvo's breakdowns, measured cuts and shot checks.
-- `references/videos.md` - all 39 source videos with Instagram links and skills (7 loosely related, flagged).
+- `references/short-form-edits.md` - for a vertical sales edit, timing defaults, a three-second close and 22 effect recipes from @edita.visuals (R01-R15 are videos 43-57).
+- `references/remake-walkthrough.md` - a full teardown-to-remake case: one reference film rebuilt in code on a different song.
+- `references/videos.md` - all 57 source videos with Instagram links and skills (7 loosely related, flagged).
 - `references/tools-and-links.md` - 54 tools with source videos, frequency, link status and aliases.
 - `references/learning-path.md` - 5-stage study plan with video/tool links and suggested exercises.
