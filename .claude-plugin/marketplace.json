@@ -1,0 +1,12 @@
+{
+  "name": "officialoriai",
+  "description": "Skills by @officialoriai for coding agents",
+  "owner": { "name": "officialoriai" },
+  "plugins": [
+    {
+      "name": "motion-design-brain",
+      "source": "./",
+      "description": "Motion and design checklists, one working method and a checked tool list, taken from 32 public reels"
+    }
+  ]
+}
