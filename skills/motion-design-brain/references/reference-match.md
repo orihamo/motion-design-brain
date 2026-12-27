@@ -2,6 +2,8 @@
 
 Use this when the brief is "remake this film" or "make it look like this". It comes from a real failure: a remake that kept the reference's story and timing, changed its whole look, scored well with a craft critic, and was rejected by the client as "not even close to the film style".
 
+First complete [Full review](full-review.md). The evidence gate there governs the rest of this file.
+
 ## Settle the goal first
 
 Two different jobs share the word "remake":
@@ -17,19 +19,19 @@ Finish a level and check it against the reference before starting the next. Deta
 
 | Level | Pin down | How |
 |---|---|---|
-| 1. Structure | Length, sections, every cut, every shot inside each section | Contact sheets at 5 frames a second for the whole film, 10 a second for transitions and fast parts. One row per shot in a shot table. |
+| 1. Structure | Length, sections, every cut, every shot inside each section | Use all available frame times and full playback. Make a row per shot and mark every internal change. Sheets are an index. |
 | 2. Each shot | Framing, camera angle, camera move, what moves and when it stops | Sizes in percent of frame. Start and end time of each move. |
 | 3. Transitions | The mechanism that turns one scene into the next | Step through frame by frame and name it in one sentence. |
 | 4. Look | Background, palette, light, material, contrast, glow | Sample colours from the frames, write hex values per scene. |
 | 5. Objects | Parts, proportions, drawing style | Ratios between parts, measured. |
 | 6. Screens and type | Every text, its size on screen, weight, position, what shows in each state | Pixels on the reference frame. |
-| 7. Motion detail | Easing, overshoot, blur, stagger, how words appear, how particles behave | 10 frames a second around each event. |
+| 7. Motion detail | Easing, overshoot, blur, stagger, how words appear, how particles behave | Step all source frames around onset, peak, reversal, handoff and rest. |
 | 8. Sound | Which events carry a hit, which ride the music | Mark hits in the shot table. |
 
 ## Rules
 
 1. Write the shot table before building. A reference shot with no row will be missing from the remake.
-2. Sample densely. A half-second shot must appear in at least two samples. Thirty stills over a 28 second film missed a whole close-up.
+2. Account for every interval. The close-up near 15.5 s was visible on an earlier sheet yet never made it into the plan. Explicitly check unflagged intervals. Thirty stills over 28 seconds missed a whole close-up. For indexing, use at least five frames per second across the film, ten through fast passages and two or more samples per half-second shot. Check the full sequence even when the index looks complete.
 3. Block out first: every shot in plain shapes with the right framing and timing, compared to the reference contact sheet. Colour and detail come after.
 4. Compare side by side every round: reference left, remake right. Anchor the pairs on the cuts of each section and spread them evenly inside it. A guessed time map makes right shots look wrong.
 5. Look at pairs full size. Thumbnails hide colour and proportion errors.
@@ -62,7 +64,7 @@ The remake then matched on a sheet of 48 paired stills. A second model, briefed 
 
 ## Rules added after that review
 
-9. Review motion from consecutive frames. A sheet of stills shows where things are, not how they got there. For every camera move and every transition, put 10 frames a second of the reference next to 10 frames a second of the remake.
+9. Review motion from consecutive frames. A ten-frame-per-second comparison can locate a move. Step through every source frame of the move on both sides, including the last still frame before it and the first stable frames after it. Play the interval at normal speed as well.
 10. Read the time map for holds. List the cut times of both films side by side. A stretch where your clock runs slower than the reference is a hold that no single frame will show.
 11. Use a second reviewer who only lists differences. Give it both films and the level table and ask for every difference with times, sizes in percent of frame and sampled colours, ranked by level. No score, no praise. The builder checks what he just changed; the reviewer finds what he never noticed.
 12. Measure sizes in a unit that travels with the object, for example body lengths of a flying thing or record widths of a deck part. Pixels stop being true the moment the camera changes.
@@ -85,6 +87,12 @@ The remake went to a second reviewer after the first list was worked through. It
 19. If the remake has to be shortened late, keep the story clock and add one mapping from story time to film time. Moving sixty beat numbers by hand is sixty chances to miss one.
 20. Look at the frame before a cut before adding a transition on top of it. A white fade over a cut that came out of an all-blue frame was a whole-frame flash, and it was removed.
 
+## Review the moments the viewer remembers
+
+21. A six-frame impact can look like a cut on a contact sheet. Agree on a short list of signature moments and their order with the viewer. For each one, write a sentence explaining how it happens. Track position, scale and rotation on every frame from approach to rest. Mark folds, occlusions and changes of direction. Compare the two strips, then watch the move at speed. If playback is unavailable, record that gap.
+22. Before each render, revisit the whole difference list in the agreed order. Mark every item done, not done or cannot do. Attach evidence for a fix and a reason for anything open. Carry unresolved items into the next round. Finish one moment at a time and recheck both joins. A long list of small fixes can still leave the main action missing.
+23. Give the viewer a private side-by-side video early, with the reference on the left and the current version on the right. Show both on the same clock at normal speed, then replay each numbered moment slowly with source times and frame numbers. Label which audio is playing. Use a separate cut-aligned view for diagnosis so the original timing errors remain visible. Ask what to change or reorder before the next build.
+
 ## Sound is part of the match
 
 The picture can be two frames accurate and the film still sounds wrong. In this case every cue was within about two frames, and both the client and the reviewer rejected the sound: synthesized pops, noise sweeps and chimes where the reference has mechanical clacks, textured keys, metal impacts and a tearing crackle.
@@ -106,6 +114,6 @@ Asked by the client after the rejected version. The honest list:
 2. The reference was sampled about once a second. Shorter shots and all motion between samples did not exist at that rate.
 3. The build went from a description in words. "Silver deck, blue ink" fits both films. Only a measurement separates them.
 4. After a fix, the builder looks for the thing he fixed.
-5. A model sees stills and hears nothing. What exists only in motion or in sound has to be measured another way, or said to be unchecked.
+5. The builder in this review saw stills and had no audio. Record what each reviewer could play and hear. Get a listening pass on each changed mix, including quiet passages and tails, before sending it to the viewer. Keep unverified listening or playback on the open list.
 
 Before any of this, run the interview in the `motion-brief` skill. Most of these failures start as a question nobody asked.

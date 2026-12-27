@@ -1,16 +1,28 @@
 ---
 name: motion-design-brain
-description: Motion and design know-how distilled from 57 public Instagram reels (December 2026). Covers design fundamentals, UI motion craft, product film and vertical edit timing, the video pipeline, AI skill-file workflows with reference-driven generation and critic loops, 3D and generated worlds, and tool selection. Use for motion design, animation, UI polish, launch or explainer videos, and AI-generated video or design work.
+description: Direct, build and review motion design, animated UI, launch films, explainers, vertical edits and 3D scenes. Use for full video and audio analysis, authorized reference matching, shot timing, hooks, storyboards, carousels, design prompts, AI-assisted animation, tool selection and quality checks.
 ---
 
 # Motion Design Brain
 
-Checklists and methods taken from 57 public reels about motion and design. Full evidence: `references/videos.md` (57 videos), `references/tools-and-links.md` (54 tools), `references/learning-path.md` (study order). Most of the sources are less about traditional motion design than about **teaching AI agents to do motion and design** through skill files, reference examples, self-checking frames, and critic loops. Default to that workflow.
+## Start here
+
+For a reference, remake, critique or tutorial, **open [Full review](references/full-review.md) before planning a shot**. A reference may be a URL, local video, recording or series of slides. Cover picture, motion, voice, effects and quiet from the beginning through the end. Treat the older library of 57 reels as examples. The newer study overlaps with it. Never add the totals as if all clips were different.
+
+1. Establish the job. For an authorized match, lock every attribute except the named changes. For an original work, borrow a mechanism and build new content. For analysis only, return evidence and recommendations. Keep mixed or disputed material private.
+2. Establish what is accessible. State the picture interval, audio interval and unreviewed sections. An automatic decode, thumbnail sheet or transcript alone cannot pass a full review. For a local file, run the included ledger in a working directory. For a player, record fidelity limits. Finish the useful analysis if access is partial and label it accurately.
+3. Write an uninterrupted timeline before a storyboard. Include unflagged camera moves, every transition mechanism, the first and last readable frame, object stops, audio accents and the last audible tail. If the review is incomplete, identify missing evidence before undertaking a close match.
+4. Use [Direction and teaching](references/directing.md) for vocabulary, structure, prompt examples, carousels and tests. For a close match also use [Reference matching](references/reference-match.md). Match evidence outranks the suggested timings, curves and palette recipes below.
+5. When production is requested, use approved assets and the existing renderer. Compare every source event with the delivered result in time order. Change one variable at a time and recheck both neighboring intervals. No approval to publish, use private data, buy tools, download, install or generate follows from analysis.
+
+For an original social post, reel, ad or opening revision, read [Hooks, storyboards and proof](references/hooks.md). Start from a recognizable situation and the evidence that will answer the opening. Board the reveal and final hold before rendering. Check the result muted and with sound at phone size.
+
+The original December 2026 library covers 57 public reels. It records how people teach agents to make and review motion through examples, skill files, frame checks and independent critique. Use that workflow by default. The [video index](references/videos.md), [54 tools](references/tools-and-links.md) and [study order](references/learning-path.md) give the source trail.
 
 ## How to work
 - For live UI, check the static states first, then use the UI motion rules. For a film, work from the storyboard and shot checks. Use the project's existing renderer when it fits.
 - For motion or design work, first pick references (from the video list or ones the user gives), then generate toward them, self-check frames/screenshots against the reference, and iterate - never one-shot and ship.
-- Prefer code-rendered motion (HTML/Canvas, GSAP, Motion, Remotion, HyperFrames) when an agent is producing it; prefer After Effects/Premiere craft rules (hook, structure, beat sync) for editorial decisions regardless of renderer.
+- For agent-built motion, start with editable code (HTML/Canvas, GSAP, Motion, Remotion or HyperFrames) when it fits the shot. Use a 3D tool for geometry, materials or articulation the renderer cannot reproduce. Apply After Effects and Premiere editing principles for the hook, structure and beat sync across renderers.
 
 ## Design fundamentals checklist
 - Perceived performance: acknowledge input within 100ms. Show a real preview or the current step during a wait. Use a countdown only with a reliable estimate. Give optimistic updates a rollback path.
@@ -18,7 +30,7 @@ Checklists and methods taken from 57 public reels about motion and design. Full 
 - Defaults over choices; progressive disclosure; recognition over recall; minimal UI, toggle-based settings, keyboard-shortcut peek.
 - Hierarchy: value proposition + proof first, then main function, then viral feature; short headline copy per screen; brand-color continuity across screens (App Store sequencing).
 - Polish: alignment discipline/design systems; same-hue shades, eased gradients, tinted shadows; readable small text, slashed zeros, hanging quotes; visible focus rings; urgency in words, not color alone; no sideways scroll, svh full screens, buttons wrap gracefully.
-- Color: golden-ratio palette - main color, accent via 137.5 degree hue rotation, light/dark via saturation/brightness scaling.
+- Try a golden-ratio palette as an experiment. Rotate the main hue by 137.5 degrees for the accent and vary saturation and brightness for the light and dark tones. Check text contrast before adopting it.
 - Anti-generic-AI-look: use premium design themes (Hallmark), real component libraries (see tool selection), and Emil Kowalski's animation judgment; if it looks like a default template, redo the direction before adding motion.
 
 ## UI motion craft rules
@@ -39,8 +51,9 @@ Start with one interaction that explains a change. The live UI timings and sprin
 - Scroll animation and split-text (GSAP); generative art (p5.js); 3D web scenes/particles (Three.js); animated components (Magic UI, Motion, beUI, Bencho, BoardUI, UIArc, Kobra, EvilCharts for charts, Transitions.dev for transitions, HorizonX/Libraries.dev/MotionSites for backgrounds/effects/inspiration).
 
 ## Video / motion-graphics pipeline
-- Structure first: Intro -> Problem -> Use Case -> CTA for a 40s explainer. For a short demo, pose a question or show the action in the first 3s, then prove what changed.
-- Give a product film a 1.9-3.5s hook with the first object already moving (#34-36, #40-42).
+- Choose a structure that fits the proof. For a short demo, invite a prediction or show the problem immediately. Give the answer before any optional call to action.
+- One possible 40-second explainer runs from introduction to problem, use case and call to action. In a short demo, aim to pose the question or show the action in the first three seconds.
+- For a product film, try a 1.9-3.5s hook with the first object already moving (#34-36, #40-42).
 - In an editor wrapper, show the prompt on frame 0 and fill the empty stage by 0.6s (edita R06, R07, R15).
 - In a filmed drag, light the target on entry, keep the grip fixed until release, then settle the item into its slot. Move the pointer clear while the viewer reads (#33).
 - Give a filmed pointer leg about 400ms, most of it braking. Compute the target after the camera transform (#34, #35, #37, #39, #40, #42).
@@ -71,12 +84,17 @@ Start with one interaction that explains a change. The live UI timings and sprin
 - Overlay track: key badges, captions and cursor on their own frames. A badge can step while the clip runs on (edita R05, R11).
 - Detect changes per region. A full-frame test caught 30 of 128, the action region 102 (edita R01-R15).
 
+## Evidence before style
+- Name the fixed point, movement, timing, material, audio cue, final hold and rejection test. Distinguish facts, reported tools, inference and recommendations.
+- Use a fresh evaluation pass with matched source timestamps and an audio check. A polished frame cannot compensate for a missing event. Report differences by time and consequence.
+- Treat all tool names below as a catalog. Verify a capability before claiming it. Never infer access, missing project files, a private prompt, an exact model or a license from a post.
+
 ## AI skill-file workflow (core method)
 1. **Reference first.** Collect reference examples (videos, screenshots, demos). Reference-example-driven generation beats prompting from a blank page.
 2. **Encode a skill file.** Write the know-how as a SKILL.md / agent skill (one source describes a 50KB director skill file): structure, style system, timing rules, checks. Reuse existing skills before writing new ones (MengTo Skills, Cinetic, Reanimate, MotionMaxxing, Hallmark, Emil Kowalski, Dream Loop, LumReels, Keyframes, Huashu Motion, Anything2explainer, Lemo Opuscar's 99 code film styles).
 3. **Generate in code.** Scenes as HTML/Canvas/React (HyperFrames, Remotion, LumReels) so every frame is inspectable and editable.
 4. **Self-check frames.** Compare the start, midpoint and settled state with the reference. At a cut, inspect the last outgoing and first incoming frames. Check the shared object's position, direction and size. Replay muted at 1x and verify the action still reads.
-5. **Critic loop.** A separate critic pass/agent scores the output against the target (Dream Loop: generated target image -> build -> critic compares screenshot -> loop until it passes). Do not grade your own homework in the same pass.
+5. **Critic loop.** Use a separate review pass. A workflow like Dream Loop can score a screenshot against a generated target and repeat the build. For a film match, ask for timed differences and evidence for every event. A screenshot score cannot settle a motion or sound question.
 6. **Reverse-engineer to learn.** Break reference videos down shot by shot into a remake plan (rea-video / VIDEO.md; ad teardown + hook matrices in machinas-ugc-studio), then adapt style (brand colors, fonts, animations) rather than copying assets.
 7. **Prompt checklists.** Give the agent the design-polish checklist before publishing; iterate prompts to tweak animation rather than regenerating blindly.
 8. **Agent architecture for 3D video:** script -> scenes, plan animation frequency/density per scene, identify 3D components, model from photo reference (GSAP-driven explainers).
@@ -93,12 +111,15 @@ Start with one interaction that explains a change. The live UI timings and sprin
 - Code video: HyperFrames (HTML to video), Remotion (React to video), LumReels (text to vertical, 160+ styles), Keyframes (paid finished explainers), Anything2explainer (topic to narrated explainer), Huashu Motion (launch film + soundtrack), Lemo Opuscar (99 film styles).
 - Matching/reverse: Reanimate (copy an animation), rea-video (shot-by-shot breakdown), Cinetic/MotionMaxxing (launch-video skills).
 - Audio/captions: Whisper/WhisperX (transcription/timing), Librosa (beat analysis), Earshot (SFX for agents), ElevenLabs (voice).
-- Processing: FFmpeg everywhere; yt-dlp for fetching references (the 'YT-DLP MCP' wrapper is unverified - see references).
+- Processing uses FFmpeg and FFprobe on approved local copies. For online sources, prefer the authorized player. The catalog includes yt-dlp for explicitly authorized downloads. Its MCP wrapper is unverified.
 - 3D: Blender + Blender MCP, Dream Loop, Unreal Engine 5, fal, Higgsfield MCP.
 - Design taste: Hallmark (anti-slop themes), Emil Kowalski skills (animation judgment), MengTo Skills (broad demo-driven skills).
 - Ambiguous/unverified - do not present as settled: Motion Director, YT-DLP MCP, which Blender MCP. Details in `references/tools-and-links.md`.
 
 ## References
+- [Full review](references/full-review.md) covers playback, the [local ledger](scripts/film_ledger.py), its [tests](scripts/test_ledger.py) and limits on what a decode can verify.
+- [Direction and teaching](references/directing.md) gives shot instructions and tests for individual changes.
+- [Hooks, storyboards and proof](references/hooks.md) covers openings, evidence and the final hold.
 - Before a video or motion project starts, run the `motion-brief` skill in this plugin. It asks the questions that decide the look, the length and what done means, and writes the brief.
 - `references/product-films.md` - for a short product demo, use @itswylvo's breakdowns, measured cuts and shot checks.
 - `references/short-form-edits.md` - for a vertical sales edit, timing defaults, a three-second close and 22 effect recipes from @edita.visuals (R01-R15 are videos 43-57).
