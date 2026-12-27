@@ -47,3 +47,65 @@ From the case above, in the order of size:
 - Material and palette: pale ink where the reference is dark cobalt on bright silver.
 - Proportion: a record 12 percent too small for its platter changed the whole top view.
 - Type: one row of a composer hidden in a state where the reference always shows it.
+
+## What still slipped through after the side-by-side
+
+The remake then matched on a sheet of 48 paired stills. A second model, briefed only to list differences, still found 25. Almost all of them live between the stills:
+
+- A camera that circles an object in one move, where the remake held an angle and then jumped to the next.
+- A camera that stays on an object through an impact, where the remake cut wide one frame before it.
+- A pause of 1.4 seconds before typing, where the reference waits 0.1. Every frame of the pause looked right.
+- An object that left the frame for a quarter of a second while its parts lifted.
+- A card that turned edge-on, where the reference keeps its face to the camera, stretches it and wipes the picture off.
+- Title rows that changed colour on every beat, where the reference does one cycle and then holds.
+- Sizes judged by eye and wrong by 5 to 20 percent: a poster, a panel, an end title.
+
+## Rules added after that review
+
+9. Review motion from consecutive frames. A sheet of stills shows where things are, not how they got there. For every camera move and every transition, put 10 frames a second of the reference next to 10 frames a second of the remake.
+10. Read the time map for holds. List the cut times of both films side by side. A stretch where your clock runs slower than the reference is a hold that no single frame will show.
+11. Use a second reviewer who only lists differences. Give it both films and the level table and ask for every difference with times, sizes in percent of frame and sampled colours, ranked by level. No score, no praise. The builder checks what he just changed; the reviewer finds what he never noticed.
+12. Measure sizes in a unit that travels with the object, for example body lengths of a flying thing or record widths of a deck part. Pixels stop being true the moment the camera changes.
+13. When the new song or the new content forces a different length, decide where the extra time goes before building: into moving shots or the end hold, never into a pause between two actions.
+14. Keep one clock for picture and sound. An event moved in one and not in the other is a bug.
+15. Keep a step log: what was compared, what it showed, what was changed, what it teaches. The next project starts from that log.
+
+## Two traps in the tools
+
+- State that leaks between frames. A value set in only one branch keeps its last value when frames are rendered out of order, so a test frame shows something the film never will, or the other way round. Set every value on every frame.
+- A stale file. A render that fails late can leave the previous film on disk under the same name. Read the last line of the render and the file time before looking at a single frame.
+
+## What a second outside review added
+
+The remake went to a second reviewer after the first list was worked through. It came back as 4 fixed, 13 partly, 7 not fixed and 1 worse.
+
+16. A fix that moves the camera changes the size of every effect in the shot. The one item that got worse was a breakup effect whose grain was fine in the wide shot and 40 to 80 pixels wide in the new close-up. After a camera fix, look again at every effect in that shot.
+17. Ask each reviewer to say first how it looked and whether it heard anything: native video or decoded frames, at what rate, with or without the soundtrack. That line tells you what the review can have caught.
+18. Measure the holds as well as the cuts. The remake was 1.87 s longer than the reference, and one hold on a finished line of text was half of that (1.37 s against 0.48 s). Nothing looked wrong in any single frame.
+19. If the remake has to be shortened late, keep the story clock and add one mapping from story time to film time. Moving sixty beat numbers by hand is sixty chances to miss one.
+20. Look at the frame before a cut before adding a transition on top of it. A white fade over a cut that came out of an all-blue frame was a whole-frame flash, and it was removed.
+
+## Sound is part of the match
+
+The picture can be two frames accurate and the film still sounds wrong. In this case every cue was within about two frames, and both the client and the reviewer rejected the sound: synthesized pops, noise sweeps and chimes where the reference has mechanical clacks, textured keys, metal impacts and a tearing crackle.
+
+- List the reference's sounds by kind and material (key, click, metal, cloth, air, sub) before choosing any. Timing is the easy half.
+- Use recordings for anything a real object would make. Free sets with a clear licence exist (for example SoundKit, CC0). Write the licence next to the files.
+- Place a recording by its loudest moment, not by its start. Some files have their loud part 100 ms in, which is three frames late.
+- Match each recording's loudness to the cue it replaces, then cap its peaks. Recordings are spikier than tones. Matched on loudness alone, the effects in this film peaked 6 dB over full scale.
+- A sub hit is silent on a phone speaker. Layer a thump with mid content on it.
+- One keyboard for all keys, with small pitch changes, and a space bar for spaces.
+- Measure each file before use: length, where the loud part sits, how bright it is. A name and a description are not enough for a builder who cannot listen.
+- Say plainly who has heard the mix. If nobody has, the person who asked is the first listener and should be told.
+
+## Why a "full review" was not enough
+
+Asked by the client after the rejected version. The honest list:
+
+1. The review was of the reference alone, and then of the remake's craft. Neither puts one frame next to the other.
+2. The reference was sampled about once a second. Shorter shots and all motion between samples did not exist at that rate.
+3. The build went from a description in words. "Silver deck, blue ink" fits both films. Only a measurement separates them.
+4. After a fix, the builder looks for the thing he fixed.
+5. A model sees stills and hears nothing. What exists only in motion or in sound has to be measured another way, or said to be unchecked.
+
+Before any of this, run the interview in the `motion-brief` skill. Most of these failures start as a question nobody asked.

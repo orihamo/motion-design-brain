@@ -33,7 +33,7 @@ It gives the agent knowledge. It does not render anything by itself.
 npx skills add orihamo/motion-design-brain
 ```
 
-**By hand.** Copy the folder `skills/motion-design-brain` into `~/.claude/skills/`.
+**By hand.** Copy the folders `skills/motion-design-brain` and `skills/motion-brief` into `~/.claude/skills/`.
 
 Start a new session after installing.
 
@@ -45,6 +45,9 @@ Ask in your own words. The agent picks the skill up when the request is about mo
 - "Plan a 40-second launch video for this app before you build anything."
 - "Which tools should I use for word-synced captions and beat-synced cuts?"
 - "Review this screen against the design polish checklist."
+- "I want a video like this reference. Run the motion brief first."
+
+The plugin holds a second skill, `motion-brief`. It interviews you before a video project starts: what kind of job it is, what may change from the reference, the look, the content, the tools, and what done and failed mean. It measures what it can from the reference by itself and ends with a written brief. It exists because a remake that was built without those answers was rejected in five words.
 
 ## What is inside
 
@@ -56,6 +59,7 @@ Ask in your own words. The agent picks the skill up when the request is about mo
 | `references/product-films.md` | Ten @itswylvo examples, a timed shot breakdown, timings measured across nine of the films and a 12-second exercise. |
 | `references/short-form-edits.md` | Fifteen @edita.visuals vertical edits: timing defaults, a three-second close and 22 effect recipes. |
 | `references/remake-walkthrough.md` | A full teardown-to-remake case: one reference film rebuilt in code on a different song. |
+| `references/reference-match.md` | How to match a reference film from the biggest level to the smallest, with side-by-side checks, the mistakes one rejected remake made, and a section on sound. |
 | `references/learning-path.md` | A five-stage study order with a practice exercise per stage. |
 
 The skill covers five areas, in this order:

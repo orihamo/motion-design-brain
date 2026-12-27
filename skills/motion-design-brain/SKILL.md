@@ -99,6 +99,7 @@ Start with one interaction that explains a change. The live UI timings and sprin
 - Ambiguous/unverified - do not present as settled: Motion Director, YT-DLP MCP, which Blender MCP. Details in `references/tools-and-links.md`.
 
 ## References
+- Before a video or motion project starts, run the `motion-brief` skill in this plugin. It asks the questions that decide the look, the length and what done means, and writes the brief.
 - `references/product-films.md` - for a short product demo, use @itswylvo's breakdowns, measured cuts and shot checks.
 - `references/short-form-edits.md` - for a vertical sales edit, timing defaults, a three-second close and 22 effect recipes from @edita.visuals (R01-R15 are videos 43-57).
 - `references/reference-match.md` - when the brief is "remake this" or "make it look like this": settle the goal, then match the reference from the biggest level (shots) down to the smallest (motion detail), with side-by-side checks.
