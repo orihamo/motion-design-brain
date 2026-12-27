@@ -4,6 +4,8 @@ One worked case. The reference is [video 33](https://www.instagram.com/reel/DhPb
 
 The steps are in the order they were done. The mistakes are real and are listed in step 8.
 
+A warning from this case: the client had asked for the same film on a new song, and this version changed the look and a motif. He rejected it. This walkthrough fits an "inspired by" brief. For a like-for-like remake, start with `reference-match.md`.
+
 ## 1. Tear the reference down first
 
 Do this before any design work. For the reference, write down:

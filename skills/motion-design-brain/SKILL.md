@@ -101,7 +101,8 @@ Start with one interaction that explains a change. The live UI timings and sprin
 ## References
 - `references/product-films.md` - for a short product demo, use @itswylvo's breakdowns, measured cuts and shot checks.
 - `references/short-form-edits.md` - for a vertical sales edit, timing defaults, a three-second close and 22 effect recipes from @edita.visuals (R01-R15 are videos 43-57).
-- `references/remake-walkthrough.md` - a full teardown-to-remake case: one reference film rebuilt in code on a different song.
+- `references/reference-match.md` - when the brief is "remake this" or "make it look like this": settle the goal, then match the reference from the biggest level (shots) down to the smallest (motion detail), with side-by-side checks.
+- `references/remake-walkthrough.md` - a teardown-to-remake case in the "inspired by" sense: one reference film's story rebuilt in code on a different song with a new look. For a like-for-like remake read `reference-match.md` first.
 - `references/videos.md` - all 57 source videos with Instagram links and skills (7 loosely related, flagged).
 - `references/tools-and-links.md` - 54 tools with source videos, frequency, link status and aliases.
 - `references/learning-path.md` - 5-stage study plan with video/tool links and suggested exercises.
